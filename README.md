@@ -4,7 +4,7 @@ Estou cursando Sistema de informação no IFBA - _CAMPUS_ FEIRA DE SANTANA e ten
 
 ## Aprendendo
 
-BASH; JAVA; GIT; GNU/LINUX.
+GNU/LINUX; BASH; JAVA; GIT.
 
 ## Soft Skills
 * Responsabilidade
