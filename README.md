@@ -1,21 +1,23 @@
-## Hi, Warrior!
+## Oi, Guerreiro(a)!
 
-I am Hitaro, a enthusiast of technology and become seeking to contribute to the world.
+Estou cursando Sistema de informação no IFBA - _CAMPUS_ FEIRA DE SANTANA e tenho afinidade em sistemas operacionais especificamente: GNU/LINUX.
 
-## Learning
+## Aprendendo
 
-<img src="https://img.shields.io/badge/vscode-bright?color=blue" /> <img src="https://img.shields.io/badge/git-orange" />
-
+BASH; JAVA; GIT; GNU/LINUX.
 
 ## Soft Skills
+* Responsabilidade
 
-* Adaptability
+* Aprendizado constante
 
-* Teamwork
+* Persistência
 
-* Communicative
+* Ética
 
-* Interested
+* Comunicação
+  
+* Desenvolvendo Maleabilidade
 
 
 
