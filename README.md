@@ -1,6 +1,6 @@
 ## Oi, Guerreiro(a)!
 
-Estou cursando Sistema de informação no IFBA - _Campus_ Feira de Santana e tenho afinidade em sistemas operacionais especificamente: GNU/LINUX.
+Estou cursando Sistema de informação no IFBA - _Campus_ Feira de Santana e tenho afinidade em sistemas operacionais especificamente: GNU/LINUX Debian.
 
 ## Aprendendo
 
