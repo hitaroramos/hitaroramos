@@ -1,25 +1,31 @@
-&#x20;\<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SEUUSUARIO/SEUUSUARIO/main/barra.svg" width="100%" alt="perfil.sh"/>
+</p>
 
-# Olá, Guerreiro(a)! 👋
+<div align="center">
 
-**Estudante de Sistemas de Informação**
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg" width="90" alt="Tux"/>
 
+### Olá, Guerreiro(a)!
+
+Estudante de Sistemas de Informação<br>
 IFBA · Campus Feira de Santana
 
-\<br/>
+</div>
 
-\<img src="[https://img.shields.io/badge/Responsabilidade-142B4A?style=flat-square](https://img.shields.io/badge/Responsabilidade-142B4A?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Aprendizado_Contínuo-142B4A?style=flat-square](https://img.shields.io/badge/Aprendizado_Contínuo-142B4A?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Persistência-142B4A?style=flat-square](https://img.shields.io/badge/Persistência-142B4A?style=flat-square)" />
+#### Minha jornada
 
-\<img src="[https://img.shields.io/badge/Ética-20242D?style=flat-square](https://img.shields.io/badge/Ética-20242D?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Comunicação-20242D?style=flat-square](https://img.shields.io/badge/Comunicação-20242D?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Maleabilidade_em_desenvolvimento-20242D?style=flat-square](https://img.shields.io/badge/Maleabilidade_em_desenvolvimento-20242D?style=flat-square)" />
+Buscando conhecimento, enfrentando desafios e evoluindo constantemente.
 
-\<br/>
+#### Competências e valores
 
-*Evoluindo constantemente, aprendendo e construindo.*
+```text
+Responsabilidade
+Aprendizado constante
+Persistência
+Ética
+Comunicação
+Maleabilidade em desenvolvimento
+```
 
-\</div>
-
-
-
-
-
-
+<sub><i>Aprender. Desenvolver. Evoluir.</i></sub>
