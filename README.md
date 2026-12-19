@@ -1,23 +1,22 @@
-## Oi, Guerreiro(a)!
+&#x20;\<div align="center">
 
-Estou cursando Sistema de informação no IFBA - _Campus_ Feira de Santana e tenho afinidade em sistemas operacionais especificamente: GNU/LINUX.
+# Olá, Guerreiro(a)! 👋
 
-## Aprendendo
+**Estudante de Sistemas de Informação**
 
-GNU/LINUX; JAVA; GIT.
+IFBA · Campus Feira de Santana
 
-## Soft Skills
-* Responsabilidade
+\<br/>
 
-* Aprendizado constante
+\<img src="[https://img.shields.io/badge/Responsabilidade-142B4A?style=flat-square](https://img.shields.io/badge/Responsabilidade-142B4A?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Aprendizado_Contínuo-142B4A?style=flat-square](https://img.shields.io/badge/Aprendizado_Contínuo-142B4A?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Persistência-142B4A?style=flat-square](https://img.shields.io/badge/Persistência-142B4A?style=flat-square)" />
 
-* Persistência
+\<img src="[https://img.shields.io/badge/Ética-20242D?style=flat-square](https://img.shields.io/badge/Ética-20242D?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Comunicação-20242D?style=flat-square](https://img.shields.io/badge/Comunicação-20242D?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Maleabilidade_em_desenvolvimento-20242D?style=flat-square](https://img.shields.io/badge/Maleabilidade_em_desenvolvimento-20242D?style=flat-square)" />
 
-* Ética
+\<br/>
 
-* Comunicação
-  
-* Desenvolvendo Maleabilidade
+*Evoluindo constantemente, aprendendo e construindo.*
+
+\</div>
 
 
 
