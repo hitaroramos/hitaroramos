@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <rect x="1" y="1" width="798" height="478" rx="12" fill="#0d1117" stroke="#30363d"/>
+
+  <circle cx="24" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="24" r="6" fill="#27c93f"/>
+  <text x="776" y="29" text-anchor="end" font-family="monospace" font-size="14" fill="#8b949e">perfil.sh</text>
+
+  <text x="400" y="105" text-anchor="middle" font-size="52">🐧</text>
+  <text x="400" y="150" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Olá, Guerreiro(a)!</text>
+  <text x="400" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#8b949e">Estudante de Sistemas de Informação</text>
+  <text x="400" y="198" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#8b949e">IFBA · Campus Feira de Santana</text>
+
+  <text x="30" y="240" font-family="sans-serif" font-size="14" font-weight="bold" fill="#58a6ff">Minha jornada</text>
+  <text x="30" y="262" font-family="sans-serif" font-size="14" fill="#c9d1d9">Buscando conhecimento, enfrentando desafios e evoluindo constantemente.</text>
+  <text x="30" y="294" font-family="sans-serif" font-size="14" font-weight="bold" fill="#58a6ff">Competências e valores</text>
+
+  <rect x="30" y="306" width="740" height="130" rx="10" fill="#161b22" stroke="#30363d"/>
+  <g font-family="monospace" font-size="14" fill="#c9d1d9">
+    <text x="50" y="332">Responsabilidade</text>
+    <text x="50" y="350">Aprendizado constante</text>
+    <text x="50" y="368">Persistência</text>
+    <text x="50" y="386">Ética</text>
+    <text x="50" y="404">Comunicação</text>
+    <text x="50" y="422">Maleabilidade em desenvolvimento</text>
+  </g>
+
+  <text x="30" y="462" font-family="sans-serif" font-size="13" font-style="italic" fill="#8b949e">Aprender. Desenvolver. Evoluir.</text>
+</svg>
