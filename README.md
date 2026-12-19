@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SEUUSUARIO/SEUUSUARIO/main/barra.svg" width="100%" alt="perfil.sh"/>
+  <img src="https://raw.githubusercontent.com/SEUUSUARIO/SEUUSUARIO/main/barra.svg" width="100%"/>
 </p>
 
 <div align="center">
